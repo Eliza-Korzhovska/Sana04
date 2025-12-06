@@ -3,16 +3,24 @@
   "WorkspaceRootPath": "C:\\Users\\Acer\\source\\repos\\Sana04\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{7C7DA8DB-7202-4819-907B-0787E3129662}|ConsoleApp\\ConsoleApp.csproj|c:\\users\\acer\\source\\repos\\sana04\\consoleapp\\currency.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C7DA8DB-7202-4819-907B-0787E3129662}|ConsoleApp\\ConsoleApp.csproj|solutionrelative:consoleapp\\currency.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C7DA8DB-7202-4819-907B-0787E3129662}|ConsoleApp\\ConsoleApp.csproj|c:\\users\\acer\\source\\repos\\sana04\\consoleapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C7DA8DB-7202-4819-907B-0787E3129662}|ConsoleApp\\ConsoleApp.csproj|solutionrelative:consoleapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C7DA8DB-7202-4819-907B-0787E3129662}|ConsoleApp\\ConsoleApp.csproj|c:\\users\\acer\\source\\repos\\sana04\\consoleapp\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C7DA8DB-7202-4819-907B-0787E3129662}|ConsoleApp\\ConsoleApp.csproj|solutionrelative:consoleapp\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{7C7DA8DB-7202-4819-907B-0787E3129662}|ConsoleApp\\ConsoleApp.csproj|c:\\users\\acer\\source\\repos\\sana04\\consoleapp\\mydate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7C7DA8DB-7202-4819-907B-0787E3129662}|ConsoleApp\\ConsoleApp.csproj|solutionrelative:consoleapp\\mydate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{7C7DA8DB-7202-4819-907B-0787E3129662}|ConsoleApp\\ConsoleApp.csproj|c:\\users\\acer\\source\\repos\\sana04\\consoleapp\\airplane.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7C7DA8DB-7202-4819-907B-0787E3129662}|ConsoleApp\\ConsoleApp.csproj|solutionrelative:consoleapp\\airplane.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{7C7DA8DB-7202-4819-907B-0787E3129662}|ConsoleApp\\ConsoleApp.csproj|c:\\users\\acer\\source\\repos\\sana04\\consoleapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7C7DA8DB-7202-4819-907B-0787E3129662}|ConsoleApp\\ConsoleApp.csproj|solutionrelative:consoleapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -27,6 +35,32 @@
             {
               "$type": "Document",
               "DocumentIndex": 0,
+              "Title": "Currency.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\Sana04\\ConsoleApp\\Currency.cs",
+              "RelativeDocumentMoniker": "ConsoleApp\\Currency.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\Sana04\\ConsoleApp\\Currency.cs",
+              "RelativeToolTip": "ConsoleApp\\Currency.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwCsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T08:40:05.048Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\Sana04\\ConsoleApp\\Product.cs",
+              "RelativeDocumentMoniker": "ConsoleApp\\Product.cs",
+              "ToolTip": "C:\\Users\\Acer\\source\\repos\\Sana04\\ConsoleApp\\Product.cs",
+              "RelativeToolTip": "ConsoleApp\\Product.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAgwF8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-06T08:26:06.463Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
               "Title": "MyDate.cs",
               "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\Sana04\\ConsoleApp\\MyDate.cs",
               "RelativeDocumentMoniker": "ConsoleApp\\MyDate.cs",
@@ -39,7 +73,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 4,
               "Title": "Airplane.cs",
               "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\Sana04\\ConsoleApp\\Airplane.cs",
               "RelativeDocumentMoniker": "ConsoleApp\\Airplane.cs",
@@ -47,12 +81,11 @@
               "RelativeToolTip": "ConsoleApp\\Airplane.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAE8AAAAlAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-06T07:41:42.017Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-12-06T07:41:42.017Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\Acer\\source\\repos\\Sana04\\ConsoleApp\\Program.cs",
               "RelativeDocumentMoniker": "ConsoleApp\\Program.cs",
