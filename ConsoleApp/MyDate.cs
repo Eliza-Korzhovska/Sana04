@@ -21,6 +21,15 @@ namespace ConsoleApp
             Hours = 10;
             Minutes = 17;
         }
+        public MyDate(int year, int month, int day, int hours, int minutes)
+        {
+            Year = year;
+            Month = month;
+            Day = day;
+            Hours = hours;
+            Minutes = minutes;
+        }
+
         public MyDate(MyDate other)
         {
             Year = other.Year;
